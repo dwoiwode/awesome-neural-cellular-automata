@@ -47,8 +47,7 @@ papers:
   - - Blaise Agúera y
     - Arcas
   urls:
-    code: https://colab.research.google.com/github/google-research/self-organising-systems/blob/master/notebooks/mnist_ca.ipynb
-    project_page: https://distill.pub/2020/selforg/mnist/
+    arxiv: https://arxiv.org/abs/2008.04965
   tags:
   - 2D Grid
   - Segmentation
@@ -260,7 +259,7 @@ papers:
   - - Kevin
     - Frans
   urls:
-    project_page: https://kvfrans.com/stampca-conditional-neural-cellular-automat
+    project_page: https://kvfrans.com/stampca-conditional-neural-cellular-automata/
     code: https://colab.research.google.com/drive/1FBEuRymdpgQiDPl5aLPrMDPVIZUM5xpg#scrollTo=8_qZe_c1uPHf
   thumbnail: assets/thumbnails/2025-02-03neuralcell_dacre.jpg
   abstract: Neural CAs define local interactions which together grow into a global
@@ -400,12 +399,12 @@ papers:
   authors:
   - - Alexandre
     - Variengien
-  - - Stefano
-    - Nichele
-  - - Tom
-    - Glover
   - - Sidney
     - Pontes-Filho
+  - - Tom
+    - Glover
+  - - Stefano
+    - Nichele
   urls:
     arxiv: https://arxiv.org/abs/2106.15240
     project_page: https://alexandrevariengien.com/self-organized-control/
@@ -762,7 +761,7 @@ papers:
   - - Mainak
     - Deb
   urls:
-    project_page: https://mainakdeb.github.io/posts/clip-guided-nca/
+    project_page: https://mainakdeb.github.io/clip-guided-nca/
   thumbnail: assets/thumbnails/2022-06-06clipguided.jpg
   abstract: ''
 - id: 2022-07-19empoweredn_grasso
@@ -1342,7 +1341,7 @@ papers:
     - Jain
   - - Aarati
     - Shrestha
-  - - Stafano
+  - - Stefano
     - Nichele
   urls:
     paper: https://zenodo.org/records/8275919
@@ -1759,8 +1758,6 @@ papers:
     - Kelly
   - - Wayne
     - Luk
-  urls:
-    paper: https://www.imperial.ac.uk/media/imperial-college/faculty-of-engineering/computing/public/2021-ug-projects/2021-msc-individual-projects/Convolutional-autoencoder-based-image-compression-in-the-image-sensor.pdf
   type: thesis
   thumbnail: assets/thumbnails/2021-09-02neuralcell_dudziak.jpg
   abstract: The cellular automata is a discrete mathematical model of computation
@@ -1807,7 +1804,7 @@ papers:
     arxiv: https://arxiv.org/abs/2204.02099
   tags:
   - Robots
-  - 3D Grid
+  - 2D Grid
   thumbnail: assets/thumbnails/2022-04-05collective_nadizar.jpg
   abstract: 'Voxel-based Soft Robots (VSRs) are a form of modular soft robots, composed
     of several deformable cubes, i.e., voxels. Each VSR is thus an ensemble of simple
@@ -2344,7 +2341,7 @@ papers:
     arxiv: https://arxiv.org/abs/2407.18114
     code: https://github.com/MECLabTUDA/M3D-NCA
   tags:
-  - 3D Grid
+  - 2D Grid
   - Medical
   thumbnail: assets/thumbnails/2024-07-25unsupervis_kalkhof.jpg
   abstract: The disparity in access to machine learning tools for medical imaging
@@ -2809,7 +2806,7 @@ papers:
     Corpus'
   year: '2025-05-13'
   authors:
-  - - Ettienne
+  - - Etienne
     - Guichard
   - - Felix
     - Reimers
@@ -3808,6 +3805,7 @@ papers:
   - - Marco
     - Lorenzi
   urls:
+    arxiv: https://arxiv.org/abs/2606.18753
     preprint: https://hal.science/hal-05489861/
   tags:
   - Medical
@@ -3969,7 +3967,7 @@ papers:
     can produce durable phenotypic reversal in human cancer cells—is experimentally
     testable and constitutes the primary falsiﬁcation criterion for this framework.'
 - id: 2026-03-02dalilearns_bhate
-  title: DALI Learns Rules Generating Spatiotemporal Transcriptions
+  title: DALI Learns Rules Generating Spatiotemporal Transcriptomics
   year: '2026-03-02'
   authors:
   - - Salil
@@ -4015,7 +4013,7 @@ papers:
   - - Michael
     - Levin
   urls:
-    arxiv: https://arxiv.org/abs/2604.10639
+    arxiv: https://arxiv.org/abs/2604.01932
     code: https://github.com/LPioL/BraiNCA
   tags:
   - ALIFE
